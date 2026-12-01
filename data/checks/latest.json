@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:05:20Z",
+ "generated": "2026-12-01T07:03:03Z",
  "latest": {
   "lexwork-oberaegeri-city|switzerland/zug/oberaegeri/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-oberaegeri-city-20261130T065922Z",
+   "check_id": "ch-lexwork-oberaegeri-city-20261201T065730Z",
    "commits": null,
    "corpus": "switzerland/zug/oberaegeri/acts",
    "error": null,
-   "finished": "2026-11-30T06:59:44Z",
+   "finished": "2026-12-01T06:57:50Z",
    "flags": [],
-   "gap": 2,
+   "gap": 1,
    "note": "oberaegeri.tlex.ch: index of 66 acts (66 in force); held 51; 0 in force and in scope not held yet, 14 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +37,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 19,
+   "requests": 16,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "66 entries, 66 in force (oberaegeri.tlex.ch)",
    "source": "lexwork-oberaegeri-city",
-   "started": "2026-11-30T06:59:22Z",
+   "started": "2026-12-01T06:57:30Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 8,
-    "versions_checked": 11,
+    "versions_checked": 10,
     "versions_differ": 0
    }
   }
