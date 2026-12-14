@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:09:37Z",
+ "generated": "2026-12-14T15:10:13Z",
  "latest": {
   "lexwork-oberaegeri-city|switzerland/zug/oberaegeri/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-oberaegeri-city-20261213T150728Z",
+   "check_id": "ch-lexwork-oberaegeri-city-20261214T150747Z",
    "commits": null,
    "corpus": "switzerland/zug/oberaegeri/acts",
    "error": "RuntimeError: switzerland-oberaegeri-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:07:30Z",
+   "finished": "2026-12-14T15:07:48Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-oberaegeri-city",
-   "started": "2026-12-13T15:07:28Z",
+   "started": "2026-12-14T15:07:47Z",
    "unexplained": 0,
    "verify": null
   }
