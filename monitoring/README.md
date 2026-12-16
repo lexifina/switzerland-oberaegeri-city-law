@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Oberaegeri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-15 15:07 UTC, Oberaegeri: Systematische Sammlung (oberaegeri.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-16 15:07 UTC, Oberaegeri: Systematische Sammlung (oberaegeri.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t150717z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 14:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t140729z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 13:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t130715z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 12:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t120725z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 11:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t110718z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 10:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t100715z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 09:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t090720z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 08:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t080748z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 05:28](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261216t052831z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 15:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261215t150719z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 14:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261215t140730z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 13:07](checks/2026-12.md#ch-lexwork-oberaegeri-city-20261215t130721z) | lexwork-oberaegeri-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
